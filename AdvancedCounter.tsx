@@ -32,4 +32,17 @@ let CounterApp: React.FC = () => {
     window.addEventListener('keydown', handleKey)
     return () => window.removeEventListener('keydown', handleKey)
   }, [count, stepValue])
+
+  <div style={{
+      maxWidth: '320px',
+      margin: '40px auto',
+      padding: '20px',
+      textAlign: 'center',
+      background: '#333',
+      color: '#fff',
+      borderRadius: '8px',
+      fontFamily: 'sans-serif'
+    }}>
+      
+      </div>
 }
