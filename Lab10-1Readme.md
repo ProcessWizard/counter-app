@@ -33,13 +33,15 @@ My updateCount function does not need the "loading" and/or "error" state as the 
 
 
 ### Issues:
- Unclear if the SetTimeout component will clear or unmount. 
+ Unclear if the SetTimeout component will clear or unmount.
+Not sure if window event listener will stop. Should not be an issue because the addEventListener and removeEventListener match their listeners by the exact same function reference which is handleKey(function object).
 
 
 
 ### Links
 
-- [Add ](https://your-solution-url.com)
+- [StackOverFlow](https://stackoverflow.com/questions/71189879/why-he-does-not-write-react-fc-on-each-function#:~:text=4-,React.,FC%20.)
+  
 - [Add ](https://your-live-site-url.com)
 
 ## Acknowledgments

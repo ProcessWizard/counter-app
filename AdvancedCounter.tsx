@@ -1,3 +1,5 @@
+import React, { useState, useEffect } from 'react'
+
 let CounterApp: React.FC = () => {
   let [count, setCount] = useState<number>(0)
   let [stepValue, setStepValue] = useState<number>(1)
@@ -79,3 +81,4 @@ let CounterApp: React.FC = () => {
   )
       
 }
+export default CounterApp
