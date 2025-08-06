@@ -21,5 +21,15 @@ let CounterApp: React.FC = () => {
     setTimeout(() => setSaved(false), 1500)
   }
 
-    useEffect
+    useEffect (() => {
+    let handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'ArrowUp') {
+        increment()
+      } else if (e.key === 'ArrowDown') {
+        decrement()
+      }
+    }
+    window.addEventListener('keydown', handleKey)
+    return () => window.removeEventListener('keydown', handleKey)
+  }, [count, stepValue])
 }
