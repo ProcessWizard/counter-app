@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react'
-
+//Counter App Function with state setters, useState and useEffect
 let CounterApp: React.FC = () => {
   let [count, setCount] = useState<number>(0)
   let [stepValue, setStepValue] = useState<number>(1)
   let [countHistory, setCountHistory] = useState<number[]>([0])
   let [saved, setSaved] = useState<boolean>(false)
-
+//History Tracking
    let updateCount = (newCount: number) => {
     setCount(newCount)
     setCountHistory(prev => [...prev, newCount])
@@ -31,6 +31,7 @@ let CounterApp: React.FC = () => {
         decrement()
       }
     }
+    //Keyboard Event Listeners
     window.addEventListener('keydown', handleKey)
     return () => window.removeEventListener('keydown', handleKey)
   }, [count, stepValue])
